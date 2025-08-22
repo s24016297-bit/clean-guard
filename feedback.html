@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CleanGuard - Community Feedback</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.14/dist/vue.js"></script>
+    <link rel="icon" type="image/png" href="logo-removebg-preview.png">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="CleanGuard Logo" class="logo">
+                <h1>CleanGuard</h1>
+            </div>
+            <div class="theme-toggle-container">
+                <button id="themeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> <span class="nav-text">Home</span></a></li>
+                    <li><a href="local-issues.html" class="nav-link"><i class="fas fa-exclamation-triangle"></i> <span class="nav-text">Local Issues</span></a></li>
+                    <li><a href="solutions.html" class="nav-link active"><i class="fas fa-lightbulb"></i> <span class="nav-text">Solutions</span></a></li>
+                    <li><a href="events.html" class="nav-link"><i class="fas fa-calendar-alt"></i> <span class="nav-text">Events</span></a></li>
+                    <li><a href="feedback.html" class="nav-link"><i class="fas fa-comments"></i> <span class="nav-text">Feedback</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="feedback-container">
+        <div id="app">
+            <section class="feedback-form-section">
+    <h2><i class="fas fa-comment-alt"></i> Submit Your Feedback</h2>
+    <p class="section-subtitle">Your opinion helps us improve our services</p>
+    
+    <div class="feedback-form">
+                    <div class="form-group">
+                        <input type="text" v-model="newFeedback.name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" v-model="newFeedback.email" placeholder="Your Email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea v-model="newFeedback.message" placeholder="Your Feedback" required></textarea>
+                    </div>
+                    <button @click="submitFeedback" class="submit-feedback-button">Submit Feedback</button>
+                </div>
+            </section>
+            
+            <section class="recent-feedback-section">
+                <h2><i class="fas fa-comments"></i> Recent Feedback</h2>
+                <div class="feedback-list">
+                    <div v-for="(feedback, index) in visibleFeedback" :key="index" class="feedback-item">
+                        <h3 class="feedback-author">{{ feedback.name }}</h3>
+                        <p class="feedback-text">{{ feedback.message }}</p>
+                        <p class="feedback-date">{{ formatDate(feedback.date) }}</p>
+                    </div>
+                </div>
+                
+                <div class="feedback-controls">
+                    <button v-if="feedback.length > 3 && !showAllFeedback" @click="showAllFeedback = true" class="view-all-button">
+                        View All Feedback ({{ feedback.length }})
+                    </button>
+                    <button v-if="showAllFeedback && feedback.length > 3" @click="showAllFeedback = false" class="view-all-button">
+                        Show Less
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 CleanGuard - Making our village cleaner</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CleanGuard - Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="logo-removebg-preview.png">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="CleanGuard Logo" class="logo">
+                <h1>CleanGuard</h1>
+            </div>
+            <div class="theme-toggle-container">
+                <button id="themeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> <span class="nav-text">Home</span></a></li>
+                    <li><a href="local-issues.html" class="nav-link"><i class="fas fa-exclamation-triangle"></i> <span class="nav-text">Local Issues</span></a></li>
+                    <li><a href="solutions.html" class="nav-link active"><i class="fas fa-lightbulb"></i> <span class="nav-text">Solutions</span></a></li>
+                    <li><a href="events.html" class="nav-link"><i class="fas fa-calendar-alt"></i> <span class="nav-text">Events</span></a></li>
+                    <li><a href="feedback.html" class="nav-link"><i class="fas fa-comments"></i> <span class="nav-text">Feedback</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="solutions-section">
+            <div class="solutions-container">
+                <h2><i class="fas fa-lightbulb"></i> Community Solutions</h2>
+                <p class="section-subtitle">Practical and innovative approaches to address our local environmental challenges</p>
+                
+                <div class="solutions-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-button active" data-tab="waste">Waste Management</button>
+                        <button class="tab-button" data-tab="recycling">Recycling</button>
+                        <button class="tab-button" data-tab="water">Waterways</button>
+                        <button class="tab-button" data-tab="education">Education</button>
+                    </div>
+                    
+                    <div class="tab-content active" id="waste">
+                        <div class="solution-card">
+                            <div class="solution-image">
+                                <img src="solution-waste.jpg" alt="Waste collection points">
+                            </div>
+                            <div class="solution-details">
+                                <h3>Smart Waste Collection Points</h3>
+                                <p>Install solar-powered smart bins with sensors that alert when full, optimizing collection routes and reducing overflow.</p>
+                                <ul class="solution-benefits">
+                                    <li><i class="fas fa-check-circle"></i> 30% reduction in collection costs</li>
+                                    <li><i class="fas fa-check-circle"></i> Prevents overflow and littering</li>
+                                    <li><i class="fas fa-check-circle"></i> Real-time monitoring</li>
+                                </ul>
+                                <div class="solution-status">
+                                    <span class="status-pending"><i class="fas fa-hourglass-half"></i> Pilot program starting next month</span>
+                                    <a href="events.html" class="action-button">Volunteer for Pilot</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-content" id="recycling">
+                        <div class="solution-card">
+                            <div class="solution-image">
+                                <img src="solution-recycling.jpeg" alt="Recycling station">
+                            </div>
+                            <div class="solution-details">
+                                <h3>Neighborhood Recycling Hubs</h3>
+                                <p>Establish convenient recycling stations in each neighborhood with clear signage and incentives for participation.</p>
+                                <ul class="solution-benefits">
+                                    <li><i class="fas fa-check-circle"></i> Projected 50% increase in recycling</li>
+                                    <li><i class="fas fa-check-circle"></i> Reward points system</li>
+                                    <li><i class="fas fa-check-circle"></i> Educational materials on-site</li>
+                                </ul>
+                                <div class="solution-status">
+                                    <span class="status-active"><i class="fas fa-spinner"></i> Currently being implemented</span>
+                                    <a href="events.html" class="action-button">Find Nearest Hub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-content" id="water">
+                        <div class="solution-card">
+                            <div class="solution-image">
+                                <img src="solution-water.jpeg" alt="River cleanup">
+                            </div>
+                            <div class="solution-details">
+                                <h3>River Guardian Program</h3>
+                                <p>Community-led monitoring and cleanup of waterways with regular patrols and reporting system for polluters.</p>
+                                <ul class="solution-benefits">
+                                    <li><i class="fas fa-check-circle"></i> Monthly cleanup events</li>
+                                    <li><i class="fas fa-check-circle"></i> Water quality monitoring</li>
+                                    <li><i class="fas fa-check-circle"></i> Youth education component</li>
+                                </ul>
+                                <div class="solution-status">
+                                    <span class="status-active"><i class="fas fa-spinner"></i> Active since January</span>
+                                    <a href="events.html" class="action-button">Join Next Cleanup</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-content" id="education">
+                        <div class="solution-card">
+                            <div class="solution-image">
+                                <img src="solution-education.jpeg" alt="School workshop">
+                            </div>
+                            <div class="solution-details">
+                                <h3>Eco-Education Initiative</h3>
+                                <p>School and community workshops teaching proper waste management, composting, and environmental stewardship.</p>
+                                <ul class="solution-benefits">
+                                    <li><i class="fas fa-check-circle"></i> Reaches 500+ students annually</li>
+                                    <li><i class="fas fa-check-circle"></i> Hands-on activities</li>
+                                    <li><i class="fas fa-check-circle"></i> Family participation encouraged</li>
+                                </ul>
+                                <div class="solution-status">
+                                    <span class="status-complete"><i class="fas fa-check-circle"></i> Running successfully</span>
+                                    <a href="events.html" class="action-button">Schedule Workshop</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="submit-solution">
+                    <h3><i class="fas fa-lightbulb"></i> Have a Solution Idea?</h3>
+                    <p>We welcome innovative ideas from community members to improve our local environment.</p>
+                    <a href="feedback.html" class="solution-button">
+                        <i class="fas fa-paper-plane"></i> Submit Your Proposal
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 CleanGuard - Making our village cleaner</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Tab functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabButtons = document.querySelectorAll('.tab-button');
+            
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons and content
+                    document.querySelectorAll('.tab-button').forEach(btn => btn.classList.remove('active'));
+                    document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    // Show corresponding content
+                    const tabId = this.getAttribute('data-tab');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
